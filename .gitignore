@@ -1,0 +1,11 @@
+.vercel
+backend/.env
+backend/venv/
+backend/__pycache__/
+api/__pycache__/
+__pycache__/
+*.pyc
+gapbridge.db
+*.log
+frontend/node_modules/
+frontend/dist/
